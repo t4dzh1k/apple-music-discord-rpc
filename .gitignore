@@ -1,0 +1,15 @@
+.tools/
+**/bin/
+**/obj/
+artifacts/
+*.user
+*.log
+.vs/
+
+# Local design references and review screenshots (the app assets live under src/).
+/Frame.png
+/exampledesign.jpg
+/ugly*.jpg
+/krivo*.jpg
+/remove.jpg
+/photo_*.jpg
