@@ -1,0 +1,25 @@
+APPLE MUSIC RPC - QUICK START
+
+1. Double-click AppleMusicRPC.exe.
+2. Open the Apple Music and Discord desktop apps.
+3. Play a song. Your Discord activity updates automatically.
+
+No installation, administrator access, .NET download or application ID is needed.
+Windows 10 version 2004 or later / Windows 11, 64-bit.
+
+If you downloaded the ZIP, extract it first, then open AppleMusicRPC.exe
+or Start.cmd. You do not need to open a terminal or run a build script.
+
+If the activity does not appear, enable activity sharing in Discord's
+Activity Privacy settings. Broadcasting can be started from the Broadcast tab.
+
+Closing the window keeps the app in the system tray by default.
+To quit completely, right-click its tray icon and choose Exit.
+
+Preferences are saved in %LOCALAPPDATA%\AppleMusicRPC.
+Updates keep your saved preferences: exit the app and replace the old EXE.
+
+Unofficial project, not affiliated with Apple or Discord.
+Bundled font license notices are included in the EXE and licenses folder.
+
+Project: https://github.com/t4dzh1k/apple-music-discord-rpc
